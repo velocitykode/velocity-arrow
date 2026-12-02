@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/brand/arrow-logo-dark.svg">
+    <img alt="Arrow" src="docs/brand/arrow-logo-light.svg" width="320">
+  </picture>
+</p>
+
 # Velocity Arrow
 
 **Arrow gives your AI coding agent the context of a Velocity app.** It is one
