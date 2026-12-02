@@ -5,8 +5,6 @@
   </picture>
 </p>
 
-# Velocity Arrow
-
 **Arrow gives your AI coding agent the context of a Velocity app.** It is one
 MCP server with two things agents do not have on their own:
 
